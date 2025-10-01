@@ -1,0 +1,11 @@
+"AddonInfo"
+{
+	"name"		"Magic System"
+	"version"		"1.0"
+	"up_date"		"2024"
+	"author_name"	"Vmbr0"
+	"author_email"	""
+	"author_url"	""
+	"info"		"Système de magie complet avec arbre de compétences et sorts"
+	"override"	"0"
+}
